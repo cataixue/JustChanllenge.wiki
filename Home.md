@@ -1,4 +1,4 @@
-# 一个大坏蛋
+# [一个大坏蛋](https://github.com/cataixue/JustChanllenge/wiki/apubble)
 # 两个大坏蛋
 * 小樱
 * 小可
